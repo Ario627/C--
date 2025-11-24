@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Buat Aku Gila</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ["JetBrains Mono", "Fira Code", "ui-monospace", "SFMono-Regular", "monospace"],
+                    },
+                    colors: {
+                        brand: {
+                            500: "#6366f1",
+                            600: "#4f46e5",
+                            700: "#4338ca",
+                        },
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 tracking-tight">
+    <header class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-700/40 via-slate-900 to-brand-500/20"></div>
+        <div class="relative mx-auto flex max-w-5xl flex-col gap-6 px-6 py-16 text-center">
+            <p class="text-sm font-semibold uppercase tracking-[0.4em] text-brand-200">Bahas Yuk</p>
+            <h1 class="text-4xl font-semibold leading-tight text-white md:text-5xl">Tipe Data Fundamental di C++</h1>
+            <p class="text-lg text-slate-200 md:text-xl">
+                Yang bisa di kasih permen hayukkkkkkkk
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 text-sm text-slate-200">
+                <span class="rounded-full border border-white/20 px-4 py-1">C++11+</span>
+                <span class="rounded-full border border-white/20 px-4 py-1">TailwindCSS</span>
+                <span class="rounded-full border border-white/20 px-4 py-1">Hands-on Practice</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="mx-auto flex max-w-6xl flex-col gap-16 px-6 py-16">
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-1 rounded-full bg-brand-500"></div>
+                <div>
+                    <p class="text-sm font-semibold text-brand-200">Fundamental</p>
+                    <h2 class="text-2xl font-semibold text-white">Tipe Data yang Paling Sering Dipakai</h2>
+                </div>
+            </div>
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">int</h3>
+                    <p class="text-sm text-slate-300">Bilangan bulat 32-bit bertanda. Cocok untuk perhitungan umum.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Range</p>
+                    <p class="font-mono text-sm text-brand-200">-2.1B s/d 2.1B</p>
+                </article>
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">long long</h3>
+                    <p class="text-sm text-slate-300">Bilangan bulat 64-bit bertanda untuk angka sangat besar.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Range</p>
+                    <p class="font-mono text-sm text-brand-200">±9.22e18</p>
+                </article>
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">float / double</h3>
+                    <p class="text-sm text-slate-300">Bilangan pecahan floating point. Double memberikan presisi 64-bit.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Presisi</p>
+                    <p class="font-mono text-sm text-brand-200">7 & 15 digit signifikan</p>
+                </article>
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">char</h3>
+                    <p class="text-sm text-slate-300">Karakter tunggal (1 byte). Dipakai untuk huruf/simbol.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Contoh</p>
+                    <p class="font-mono text-sm text-brand-200">char grade = 'A';</p>
+                </article>
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">bool</h3>
+                    <p class="text-sm text-slate-300">Nilai logika true / false. Sering dipakai di kondisi & flag.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Ukuran</p>
+                    <p class="font-mono text-sm text-brand-200">1 byte (umumnya)</p>
+                </article>
+                <article class="rounded-2xl border border-white/5 bg-white/5 p-5 shadow-lg shadow-brand-500/10">
+                    <h3 class="text-xl font-semibold text-white">std::string</h3>
+                    <p class="text-sm text-slate-300">Kelas string modern dari STL untuk teks dinamis.</p>
+                    <p class="mt-4 text-xs uppercase tracking-wide text-slate-400">Header</p>
+                    <p class="font-mono text-sm text-brand-200">#include &lt;string&gt;</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-1 rounded-full bg-brand-500"></div>
+                <div>
+                    <p class="text-sm font-semibold text-brand-200">Perbandingan Singkat</p>
+                    <h2 class="text-2xl font-semibold text-white">Kapan Menggunakan Tipe Tertentu?</h2>
+                </div>
+            </div>
+            <div class="overflow-hidden rounded-2xl border border-white/5 bg-white/5">
+                <table class="w-full text-sm">
+                    <thead class="bg-white/10 text-left uppercase tracking-wide text-slate-300">
+                        <tr>
+                            <th class="px-6 py-4">Tipe</th>
+                            <th class="px-6 py-4">Ukuran</th>
+                            <th class="px-6 py-4">Contoh Penggunaan</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5 text-slate-200">
+                        <tr>
+                            <td class="px-6 py-4 font-semibold text-white">unsigned int</td>
+                            <td class="px-6 py-4">32-bit</td>
+                            <td class="px-6 py-4">Hitung sesuatu yang tidak boleh negatif, mis. jumlah stok.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-semibold text-white">size_t</td>
+                            <td class="px-6 py-4">Platform dependent</td>
+                            <td class="px-6 py-4">Index/ukuran container STL.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-semibold text-white">auto</td>
+                            <td class="px-6 py-4">Tergantung ekspresi</td>
+                            <td class="px-6 py-4">Membuat kode generik & mudah refactor.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-semibold text-white">struct</td>
+                            <td class="px-6 py-4">Gabungan field</td>
+                            <td class="px-6 py-4">Menyimpan data kompleks (mis. Vector3, Mahasiswa).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="space-y-6">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-1 rounded-full bg-brand-500"></div>
+                <div>
+                    <p class="text-sm font-semibold text-brand-200">Contoh Kode</p>
+                    <h2 class="text-2xl font-semibold text-white">Deklarasi dan Inisialisasi</h2>
+                </div>
+            </div>
+            <pre class="overflow-x-auto rounded-2xl border border-white/5 bg-slate-900/70 p-6 font-mono text-sm leading-relaxed text-brand-100"><code>// contoh_tipe_data.cpp
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+int main() {
+    int usia = 21;
+    float suhu = 36.6f;
+    double pi = 3.14159265359;
+    char simbol = '#';
+    bool isAktif = true;
+    std::string nama = "Aurora";
+
+    std::cout &lt;&lt; "Halo, " &lt;&lt; nama
+              &lt;&lt; " usia " &lt;&lt; usia
+              &lt;&lt; " tahun" &lt;&lt; std::endl;
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <section class="grid gap-10 lg:grid-cols-2">
+            <div class="space-y-6 rounded-3xl border border-brand-500/30 bg-white/5 p-6">
+                <div class="flex items-center gap-3">
+                    <div class="h-10 w-1 rounded-full bg-brand-500"></div>
+                    <div>
+                        <p class="text-sm font-semibold text-brand-200">Uji Coba</p>
+                        <h2 class="text-2xl font-semibold text-white">Simulasikan Deklarasi</h2>
+                    </div>
+                </div>
+                <form id="typeForm" class="space-y-4">
+                    <label class="block text-sm text-slate-300">
+                        Pilih tipe data
+                        <select id="dataType" class="mt-1 w-full rounded-xl border border-white/10 bg-slate-900/60 px-4 py-3 text-white focus:border-brand-500 focus:outline-none">
+                            <option value="int">int</option>
+                            <option value="long long">long long</option>
+                            <option value="float">float</option>
+                            <option value="double">double</option>
+                            <option value="char">char</option>
+                            <option value="bool">bool</option>
+                            <option value="std::string">std::string</option>
+                        </select>
+                    </label>
+                    <label class="block text-sm text-slate-300">
+                        Nilai yang ingin kamu simpan
+                        <input id="dataValue" type="text" placeholder="Mis. 42 atau 'A'" class="mt-1 w-full rounded-xl border border-white/10 bg-slate-900/60 px-4 py-3 text-white focus:border-brand-500 focus:outline-none" required>
+                    </label>
+                    <button type="submit" class="w-full rounded-xl bg-brand-500 px-4 py-3 font-semibold text-white transition hover:bg-brand-600">Buat Deklarasi</button>
+                </form>
+                <div id="typeResult" class="rounded-2xl border border-white/5 bg-slate-900/70 p-5 text-sm text-slate-200">
+                    Masukkan nilai untuk melihat contoh kode dan info ukuran.
+                </div>
+            </div>
+
+            <div class="space-y-6 rounded-3xl border border-emerald-500/20 bg-white/5 p-6">
+                <div class="flex items-center gap-3">
+                    <div class="h-10 w-1 rounded-full bg-emerald-400"></div>
+                    <div>
+                        <p class="text-sm font-semibold text-emerald-200">Mini Quiz (kalo ga bisa maju)</p>
+                        <h2 class="text-2xl font-semibold text-white">Tes Cepat Pemahaman</h2>
+                    </div>
+                </div>
+                <form id="quizForm" class="space-y-4 text-sm text-slate-200">
+                    <fieldset class="space-y-2 rounded-2xl border border-white/5 bg-slate-900/40 p-4">
+                        <legend class="text-sm font-semibold text-white">1. Tipe apa yang paling aman untuk nilai uang dengan presisi tinggi?</legend>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q1" value="int" class="accent-brand-500">
+                            <span>int</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q1" value="double" class="accent-brand-500">
+                            <span>double</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q1" value="char" class="accent-brand-500">
+                            <span>char</span>
+                        </label>
+                    </fieldset>
+                    <fieldset class="space-y-2 rounded-2xl border border-white/5 bg-slate-900/40 p-4">
+                        <legend class="text-sm font-semibold text-white">2. Tipe apa yang cocok untuk jumlah elemen vector&lt;T&gt;?</legend>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q2" value="size_t" class="accent-brand-500">
+                            <span>size_t</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q2" value="bool" class="accent-brand-500">
+                            <span>bool</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                            <input type="radio" name="q2" value="float" class="accent-brand-500">
+                            <span>float</span>
+                        </label>
+                    </fieldset>
+                    <button type="submit" class="w-full rounded-xl bg-emerald-500 px-4 py-3 font-semibold text-slate-900 transition hover:bg-emerald-400">Cek Jawaban</button>
+                </form>
+                <div id="quizResult" class="rounded-2xl border border-white/5 bg-slate-900/70 p-5 text-sm text-slate-200">
+                    Jawab pertanyaan lalu klik "Cek Jawaban".
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-white/5 bg-slate-950/80 py-8">
+        <div class="mx-auto flex max-w-5xl flex-col gap-2 px-6 text-center text-sm text-slate-400">
+            <p>Yang nyolong di cium bahlil</p>
+        </div>
+    </footer>
+
+    <script>
+        const typeMeta = {
+            "int": { size: "4 byte", range: "-2.147.483.648 s/d 2.147.483.647", example: "int angka = 42;" },
+            "long long": { size: "8 byte", range: "±9.22e18", example: "long long populasi = 8200000000LL;" },
+            "float": { size: "4 byte", range: "±3.4e38", example: "float suhu = 36.6f;" },
+            "double": { size: "8 byte", range: "±1.7e308", example: "double pi = 3.14159265359;" },
+            "char": { size: "1 byte", range: "-128 s/d 127 (ASCII)", example: "char huruf = 'Z';" },
+            "bool": { size: "1 byte", range: "true / false", example: "bool isReady = true;" },
+            "std::string": { size: "Dinamis", range: "Ditentukan oleh panjang teks", example: "std::string nama = \"Nadia\";" },
+        };
+
+        const form = document.getElementById("typeForm");
+        const resultBox = document.getElementById("typeResult");
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const type = document.getElementById("dataType").value;
+            const valueInput = document.getElementById("dataValue").value.trim();
+            if (!valueInput) {
+                resultBox.textContent = "Masukkan nilai valid terlebih dahulu.";
+                return;
+            }
+
+            const meta = typeMeta[type];
+            const snippet = buildSnippet(type, valueInput);
+            resultBox.innerHTML = `
+                <p class="text-xs uppercase tracking-wide text-brand-200">Deklarasi</p>
+                <pre class="mt-2 overflow-x-auto rounded-xl bg-slate-950/60 p-4 font-mono text-sm text-emerald-200">${snippet}</pre>
+                <div class="mt-4 grid gap-3 text-xs text-slate-300 sm:grid-cols-2">
+                    <div>
+                        <p class="font-semibold text-white">Ukuran umum</p>
+                        <p>${meta.size}</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-white">Rentang</p>
+                        <p>${meta.range}</p>
+                    </div>
+                </div>
+                <p class="mt-4 text-xs uppercase tracking-wide text-brand-200">Contoh lain</p>
+                <p class="font-mono text-sm text-slate-100">${meta.example}</p>
+            `;
+        });
+
+        function buildSnippet(type, rawValue) {
+            let value = rawValue;
+            if (type === "char") {
+                value = value.length === 1 ? `'${value}'` : `'${value.charAt(0)}' // otomatis ambil char pertama`;
+            } else if (type === "std::string") {
+                value = `"${value.replace(/"/g, '\\"')}"`;
+            } else if (type === "float" && !value.toLowerCase().includes("f")) {
+                value = `${value}f`;
+            } else if (type === "long long" && !value.toLowerCase().includes("ll")) {
+                value = `${value}LL`;
+            } else if (type === "bool") {
+                const normalized = rawValue.toLowerCase();
+                const isTrue = ["true", "1", "ya", "y", "on"].includes(normalized);
+                value = isTrue ? "true" : "false";
+            }
+            const varName = type === "std::string" ? "teks" : "nilai";
+            return `${type} ${varName} = ${value};`;
+        }
+
+        const quizForm = document.getElementById("quizForm");
+        const quizResult = document.getElementById("quizResult");
+        quizForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const answer1 = quizForm.elements["q1"].value;
+            const answer2 = quizForm.elements["q2"].value;
+            let score = 0;
+            if (answer1 === "double") score += 1;
+            if (answer2 === "size_t") score += 1;
+            quizResult.innerHTML = score === 2
+                ? '<p class="text-emerald-300">Mantap! Kamu sudah paham kapan memakai tipe data tersebut.</p>'
+                : '<p class="text-amber-300">Coba lagi ya. Hint: presisi tinggi & index STL.</p>';
+        });
+    </script>
+</body>
+</html>
